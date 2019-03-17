@@ -5,6 +5,9 @@ Welcome to the nuBuilder4wp wiki!
 ### Website
 https://www.nubuilder.com
 
+### Download
+https://sourceforge.net/projects/nubuilder/
+
 ### Videos
 https://www.nubuilder.com/videos
 
